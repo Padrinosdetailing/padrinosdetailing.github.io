@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Padrinos Detailing | Mobile Auto & Can-Am Detailing</title>
+  <title>Padrinos Detailing LLC | Mobile Auto & Can-Am Detailing</title>
   <style>
     :root {
-      --bg-dark: #0c0e12;
-      --bg-card: #161920;
-      --accent: #f59e0b;
-      --accent-hover: #d97706;
-      --text-main: #f3f4f6;
-      --text-muted: #9ca3af;
-      --border: #262b36;
+      --bg-dark: #0c0a08;
+      --bg-card: #171410;
+      --accent: #e5b84b;
+      --accent-hover: #cfa035;
+      --text-main: #f5f2eb;
+      --text-muted: #b0a899;
+      --border: #2e281e;
     }
 
     * {
@@ -29,8 +29,8 @@
     }
 
     header {
-      background-color: rgba(12, 14, 18, 0.95);
-      padding: 16px 20px;
+      background-color: rgba(12, 10, 8, 0.95);
+      padding: 14px 18px;
       position: sticky;
       top: 0;
       z-index: 100;
@@ -38,10 +38,11 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 10px;
     }
 
     .logo {
-      font-size: 1.2rem;
+      font-size: 1.1rem;
       font-weight: 800;
       letter-spacing: 0.5px;
       color: #fff;
@@ -52,6 +53,26 @@
       color: var(--accent);
     }
 
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ig-nav-btn {
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
     .nav-btn {
       background-color: var(--accent);
       color: #000;
@@ -59,19 +80,20 @@
       border-radius: 6px;
       text-decoration: none;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.85rem;
+      white-space: nowrap;
     }
 
     .hero {
       padding: 60px 20px;
       text-align: center;
-      background: linear-gradient(180deg, #141821 0%, var(--bg-dark) 100%);
+      background: linear-gradient(180deg, #1b1610 0%, var(--bg-dark) 100%);
       border-bottom: 1px solid var(--border);
     }
 
     .badge {
       display: inline-block;
-      background: rgba(245, 158, 11, 0.15);
+      background: rgba(229, 184, 75, 0.15);
       color: var(--accent);
       padding: 6px 14px;
       border-radius: 20px;
@@ -89,7 +111,7 @@
 
     .hero p {
       color: var(--text-muted);
-      max-width: 560px;
+      max-width: 580px;
       margin: 0 auto 28px auto;
       font-size: 1.05rem;
     }
@@ -111,6 +133,7 @@
       font-weight: 700;
       font-size: 1rem;
       display: block;
+      text-align: center;
     }
 
     .btn-secondary {
@@ -123,18 +146,21 @@
       font-size: 1rem;
       border: 1px solid var(--border);
       display: block;
+      text-align: center;
     }
 
     .container {
-      max-width: 1050px;
+      max-width: 1100px;
       margin: 0 auto;
       padding: 50px 20px;
     }
 
     .section-title {
       text-align: center;
-      font-size: 1.8rem;
-      margin-bottom: 10px;
+      font-size: 1.85rem;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
     }
 
     .section-subtitle {
@@ -149,20 +175,20 @@
       gap: 20px;
     }
 
-    @media (min-width: 650px) {
+    @media (min-width: 680px) {
       .grid {
         grid-template-columns: repeat(2, 1fr);
       }
       .cta-group {
         flex-direction: row;
-        max-width: 460px;
+        max-width: 540px;
         justify-content: center;
       }
     }
 
-    @media (min-width: 980px) {
+    @media (min-width: 1024px) {
       .grid {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(3, 1fr);
       }
     }
 
@@ -178,7 +204,7 @@
 
     .card.featured {
       border-color: var(--accent);
-      box-shadow: 0 0 20px rgba(245, 158, 11, 0.08);
+      box-shadow: 0 0 24px rgba(229, 184, 75, 0.12);
     }
 
     .popular-tag {
@@ -192,21 +218,22 @@
     }
 
     .card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 6px;
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      color: #fff;
     }
 
-    .price {
-      font-size: 1.5rem;
-      font-weight: 800;
+    .price-block {
+      background: rgba(229, 184, 75, 0.08);
+      border: 1px solid rgba(229, 184, 75, 0.25);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 18px;
+      font-weight: 700;
       color: var(--accent);
-      margin-bottom: 16px;
-    }
-
-    .price span {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      font-weight: 400;
+      font-size: 1.05rem;
+      line-height: 1.4;
     }
 
     .card ul {
@@ -217,14 +244,53 @@
     .card ul li {
       padding: 6px 0;
       color: var(--text-muted);
-      font-size: 0.92rem;
+      font-size: 0.95rem;
       border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     }
 
     .card ul li::before {
-      content: "✓ ";
+      content: "• ";
       color: var(--accent);
       font-weight: bold;
+    }
+
+    .extras-box {
+      margin-top: 32px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .extras-box h3 {
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .extras-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .extra-pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      color: var(--text-main);
+      font-size: 0.95rem;
+    }
+
+    .extra-pill span {
+      color: var(--accent);
+      margin-right: 6px;
     }
 
     .gallery-grid {
@@ -270,103 +336,74 @@
       font-size: 0.85rem;
       border-top: 1px solid var(--border);
     }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
 
   <header>
     <div class="logo">PADRINOS <span>DETAILING</span></div>
-    <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20get%20a%20quote." class="nav-btn">Text for Quote</a>
+    <div class="header-actions">
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="ig-nav-btn">Instagram</a>
+      <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20book%20a%20detail." class="nav-btn">Text to Book</a>
+    </div>
   </header>
 
   <section class="hero">
-    <div class="badge">Mobile Detailing • Cars, Trucks &amp; Can-Ams</div>
-    <h1>Showroom Shine Delivered Straight to You</h1>
-    <p>From daily drivers to off-road Can-Ams, Padrinos Detailing brings deep interior cleaning, gloss enhancement, and full protection to your driveway.</p>
+    <div class="badge">Mobile Service Available • Satisfaction Guaranteed</div>
+    <h1>Detail Service Menu</h1>
+    <p>Professional mobile detailing for cars, trucks, SUVs, and Can-Ams in Tucson, AZ. Delivered straight to your driveway.</p>
     <div class="cta-group">
       <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20book%20a%20detail." class="btn-primary">Text (520) 912-8727</a>
-      <a href="#services" class="btn-secondary">View Packages</a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="btn-secondary">@Padrinos_detailing_llc</a>
     </div>
   </section>
 
   <section id="services" class="container">
-    <h2 class="section-title">Detailing Packages</h2>
-    <p class="section-subtitle">Select a package below to text us directly for booking &amp; exact vehicle pricing</p>
+    <h2 class="section-title">Packages &amp; Pricing</h2>
+    <p class="section-subtitle">Tap any package below to text us directly and book your spot</p>
 
     <div class="grid">
       <div class="card">
         <div>
           <h3>Basic Wash</h3>
-          <div class="price">$XX <span>starting</span></div>
+          <div class="price-block">$60 Cars &nbsp;|&nbsp; $70 Trucks/SUVs</div>
           <ul>
-            <li>Foam cannon hand wash</li>
-            <li>Wheel faces &amp; tire clean</li>
-            <li>Bug &amp; light road grime removal</li>
-            <li>Streak-free exterior windows</li>
-            <li>Tire shine dressing</li>
+            <li>Hand Wash Exterior</li>
+            <li>Wheel Wells</li>
+            <li>Tire Shine</li>
+            <li>Exterior Windows</li>
           </ul>
         </div>
-        <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20book%20the%20Basic%20Wash." class="btn-secondary" style="text-align:center;">Book Basic Wash</a>
+        <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20book%20the%20Basic%20Wash." class="btn-secondary">Book Basic Wash</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Bronze Package</h3>
+          <div class="price-block">$100 Cars &nbsp;|&nbsp; $120 Trucks/SUVs</div>
+          <ul>
+            <li>Hand Wash Exterior</li>
+            <li>Vacuum</li>
+            <li>Interior Wipe Down</li>
+            <li>Clean Windows</li>
+            <li>Wheel &amp; Tire Deep Clean + Gloss Finish</li>
+          </ul>
+        </div>
+        <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20book%20the%20Bronze%20Package." class="btn-secondary">Book Bronze Package</a>
       </div>
 
       <div class="card">
         <div>
           <h3>Gold Package</h3>
-          <div class="price">$XX <span>starting</span></div>
+          <div class="price-block">$120 Cars &nbsp;|&nbsp; $150 Trucks/SUVs</div>
           <ul>
-            <li>Everything in Basic Wash</li>
-            <li>Full interior vacuum &amp; wipe-down</li>
-            <li>Spray wax / paint gloss sealant</li>
-            <li>Door jambs &amp; cupholders cleaned</li>
-            <li>Interior glass &amp; UV dash protectant</li>
-          </ul>
-        </div>
-        <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20book%20the%20Gold%20Package." class="btn-secondary" style="text-align:center;">Book Gold Package</a>
-      </div>
-
-      <div class="card featured">
-        <div>
-          <span class="popular-tag">★ Best Value</span>
-          <h3>Padrinos Signature</h3>
-          <div class="price">$XX <span>starting</span></div>
-          <ul>
-            <li>Complete exterior decon &amp; wax</li>
-            <li>Deep carpet &amp; seat shampoo</li>
-            <li>Steam clean vents &amp; crevices</li>
-            <li>Leather clean &amp; deep condition</li>
-            <li>Engine bay &amp; wheel barrel detail</li>
-          </ul>
-        </div>
-        <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20book%20Padrinos%20Signature." class="btn-primary" style="text-align:center;">Book Signature</a>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>Can-Ams</h3>
-          <div class="price">$XX <span>starting</span></div>
-          <ul>
-            <li>Heavy mud &amp; desert dust removal</li>
-            <li>Suspension, frame &amp; undercarriage rinse</li>
-            <li>Interior cockpit, seats &amp; dash scrub</li>
-            <li>Plastic &amp; fender UV restoration</li>
-            <li>Wheels, tires &amp; cage wipedown</li>
-          </ul>
-        </div>
-        <a href="sms:5209128727?body=Hi%20Padrinos%20Detailing!%20I'd%20like%20to%20book%20a%20Can-Am%20detail." class="btn-secondary" style="text-align:center;">Book Can-Am Detail</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="container" style="padding-top: 10px;">
-    <h2 class="section-title">Recent Work</h2>
-    <p class="section-subtitle">Check out our latest details and Can-Am cleanups</p>
-    <div class="gallery-grid">
-      <div class="photo-box">Photo 1: Padrinos Signature Finish</div>
-      <div class="photo-box">Photo 2: Can-Am Mud to Showroom</div>
-      <div class="photo-box">Photo 3: Deep Interior Clean</div>
-      <div class="photo-box">Photo 4: Gloss &amp; Wheel Detail</div>
-    </div>
-  </section>
-
-  <section class="container">
-    <div class="contact-box">
+            <li>Everything in Bronze</li>
+            <li>Ceramic Spray Protection</li>
+            <li>Deep Interior Vacuum</li>
+            <li>Leather Conditioning</li>
